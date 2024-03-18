@@ -1,13 +1,19 @@
 Welcome to the 7376212AD154 wiki!
 
-Date: 17.03.2003
+Date: 17.03.2024
 ----------------
 
-1) Installed VS code.
+1) I have created a GitHub epository for Go lang
 
-![image](https://github.com/KishoreNath7806/7376212AD154/assets/159239786/e24de3d4-2e05-4cf6-8f45-1a17d35206d3)
+2) Have VScode installed
 
-2) Installed GO lang and installed extension in VS code
+3) Added Extensions for Go lang.
+
+4) Installed PostMan
+![image](https://github.com/KishoreNath7806/7376212AD154/assets/159239786/90475770-a8d7-4b00-97d7-cc42d0e8c185)
+
+5)
+
 
 
 
