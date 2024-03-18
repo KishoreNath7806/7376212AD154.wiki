@@ -10,8 +10,6 @@ Date: 17.03.2024
 3) Added Extensions for Go lang.
 
 4) Installed PostMan
-![image](https://github.com/KishoreNath7806/7376212AD154/assets/159239786/90475770-a8d7-4b00-97d7-cc42d0e8c185)
-
 ![image](https://github.com/KishoreNath7806/7376212AD154/assets/159239786/5528de65-cb87-4c66-be11-35f6bb18ee5e)
 
 5) hello world:
